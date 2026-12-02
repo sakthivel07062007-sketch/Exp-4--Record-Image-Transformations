@@ -75,7 +75,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 
-img = cv2.imread("vjk.jpeg")
+img = cv2.imread("hawk.jpg")
 
 if img is None:
     print("Error: Image not found")
@@ -260,9 +260,9 @@ plt.show()
 ```
 
 ### Developed By:
-### **Name: JINITH KUMAR V**  
+### **Name: SAKTHIVEL K**  
 
-### **Register No: 212225040157**
+### **Register No: 212225240133**
 
 
 ---
@@ -272,21 +272,24 @@ plt.show()
 - Original image is displayed  
 - Translated image (shifted right and down) is displayed  
 
-<img width="622" height="425" alt="image" src="https://github.com/user-attachments/assets/360fefa0-ad6d-4b3e-a1b5-d10cd1b01aa5" />
+<img width="1280" height="390" alt="image" src="https://github.com/user-attachments/assets/70b2eed1-6ddc-49da-a5bc-c6952194a88d" />
+
 
 ### Image Scaling
 - Original image is displayed  
 - Downscaled image (0.5×) is displayed  
 - Upscaled image (2×) is displayed  
 
-<img width="856" height="425" alt="image" src="https://github.com/user-attachments/assets/7dff8343-78df-4e7a-9082-faf0901e83d0" />
+<img width="1522" height="325" alt="image" src="https://github.com/user-attachments/assets/475e596e-df4c-433b-bc07-5660f666a4de" />
+
 
 ### Image Shearing
 - Original image is displayed  
 - Horizontally sheared image is displayed  
 - Vertically sheared image is displayed  
 
-<img width="839" height="425" alt="image" src="https://github.com/user-attachments/assets/dca03064-83e7-4134-8c4d-ea0499a9c7af" />
+<img width="1512" height="526" alt="image" src="https://github.com/user-attachments/assets/b2a58f63-f8f4-4933-b7d9-0b3497eaa75a" />
+
 
 ### Image Reflection
 - Original image is displayed  
@@ -294,14 +297,16 @@ plt.show()
 - Vertically flipped image is displayed  
 - Both-axis flipped image is displayed
 
-<img width="927" height="425" alt="image" src="https://github.com/user-attachments/assets/41f4ade1-527c-4c14-8ac6-ece5db673126" />
+<img width="1516" height="241" alt="image" src="https://github.com/user-attachments/assets/17f17652-2ed0-4c55-a309-d4ef002ff16d" />
+
 
 ### Image Rotation
 - Original image is displayed  
 - 45° rotated image is displayed  
 - 90° rotated image is displayed  
 
-<img width="746" height="425" alt="image" src="https://github.com/user-attachments/assets/f5640319-5deb-4181-bb44-32aa1e4d1195" />
+<img width="1262" height="267" alt="image" src="https://github.com/user-attachments/assets/9154cd54-5209-4b8a-9bf7-5f8d6c5b7179" />
+
 
 ---
 
